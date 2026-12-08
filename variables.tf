@@ -36,3 +36,9 @@ variable "instance_type" {
   type        = string
   default     = "t3.micro"
 }
+
+variable "db_multi_az" {
+  description = "Run RDS with a standby in a second AZ (higher cost)"
+  type        = bool
+  default     = true
+}

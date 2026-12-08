@@ -13,3 +13,8 @@ output "app_subnet_ids" {
 output "data_subnet_ids" {
   value = aws_subnet.data[*].id
 }
+
+output "alb_dns_name" {
+  description = "Open this in a browser"
+  value       = aws_lb.web.dns_name
+}

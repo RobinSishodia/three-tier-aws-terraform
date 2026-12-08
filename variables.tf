@@ -30,3 +30,9 @@ variable "data_subnet_cidrs" {
   type    = list(string)
   default = ["10.0.21.0/24", "10.0.22.0/24"]
 }
+
+variable "instance_type" {
+  description = "EC2 instance type for the web servers"
+  type        = string
+  default     = "t3.micro"
+}

@@ -7,6 +7,7 @@ resource "aws_launch_template" "web" {
   name_prefix   = "${var.project_name}-web-"
   image_id      = data.aws_ssm_parameter.al2023.value
   instance_type = var.instance_type
+  iam_instance_profile { name = aws_iam_instance_profile.web.name }
 
   vpc_security_group_ids = [aws_security_group.app.id]
 

@@ -42,3 +42,8 @@ variable "db_multi_az" {
   type        = bool
   default     = true
 }
+
+variable "alert_email" {
+  description = "Email address for CloudWatch alarm notifications"
+  type        = string
+}
